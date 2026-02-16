@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azaad Newspaper - Front Page</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background-color: #f4f1ea;
+            color: #1a1a1a;
+            padding: 15px;
+            line-height: 1.4;
+        }
+        .newspaper-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: #faf8f3;
+            padding: 10px;
+            border: 2px solid #333;
+        }
+        
+        /* Header Section */
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            border-bottom: 3px solid #000;
+            padding-bottom: 5px;
+            margin-bottom: 8px;
+        }
+        .header-left {
+            flex: 1;
+        }
+        .main-headline-banner {
+            background-color: #8b0000;
+            color: white;
+            padding: 8px 15px;
+            font-size: 26px;
+            font-weight: bold;
+            text-align: center;
+            border: 2px solid #000;
+            margin-bottom: 3px;
+        }
+        .publication-info {
+            font-size: 11px;
+            margin-bottom: 3px;
+            font-weight: bold;
+        }
+        .header-right {
+            text-align: right;
+            border-left: 2px solid #000;
+            padding-left: 15px;
+            min-width: 180px;
+        }
+        .logo-container {
+            text-align: center;
+            margin-bottom: 3px;
+        }
+        .logo-container img {
+            height: 60px;
+            border: 1px solid #333;
+        }
+        .independent-text {
+            font-size: 14px;
+            font-weight: bold;
+            text-align: center;
+            letter-spacing: 3px;
+            margin-top: 3px;
+            padding: 3px 0;
+            background-color: #000;
+            color: white;
+        }
+        .date-price {
+            text-align: right;
+            font-size: 11px;
+            font-weight: bold;
+            margin-top: 5px;
+        }
+        
+        /* Main Content - 3 Column Layout */
+        .content-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 15px;
+            margin-top: 10px;
+        }
+        
+        .column {
+            border-right: 1px solid #999;
+            padding-right: 12px;
+        }
+        .column:last-child {
+            border-right: none;
+            padding-right: 0;
+        }
+        
+        /* Article Styles */
+        .article {
+            margin-bottom: 15px;
+        }
+        .article h2 {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 5px;
+            line-height: 1.2;
+            color: #000;
+        }
+        .article h3 {
+            font-size: 15px;
+            font-weight: bold;
+            margin-bottom: 5px;
+            line-height: 1.2;
+        }
+        .article p {
+            font-size: 13px;
+            text-align: justify;
+            margin-bottom: 8px;
+            line-height: 1.5;
+        }
+        
+        /* Image Styles */
+        .article-image {
+            width: 100%;
+            border: 1px solid #333;
+            margin: 8px 0;
+        }
+        .image-caption {
+            font-size: 10px;
+            font-style: italic;
+            text-align: center;
+            margin-top: 3px;
+            margin-bottom: 8px;
+            color: #444;
+        }
+        
+        /* Small Portrait Image (Yahya) */
+        .portrait-right {
+            float: right;
+            width: 90px;
+            margin: 0 0 8px 10px;
+            border: 1px solid #333;
+        }
+        
+        /* Special Boxes */
+        .sidebar-box {
+            border: 2px solid #000;
+            padding: 10px;
+            margin: 10px 0;
+            background-color: #fff8e7;
+        }
+        .sidebar-box h4 {
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 5px;
+            text-align: center;
+            border-bottom: 1px solid #000;
+            padding-bottom: 3px;
+        }
+        .sidebar-box ul {
+            font-size: 11px;
+            padding-left: 20px;
+            margin-top: 5px;
+        }
+        .sidebar-box li {
+            margin-bottom: 3px;
+        }
+        
+        /* Highlights */
+        .highlight-red {
+            color: #8b0000;
+        }
+        .highlight-navy {
+            color: #000080;
+        }
+        .highlight-green {
+            color: #006400;
+        }
+        
+        /* Dividers */
+        .section-divider {
+            border-bottom: 1px dashed #666;
+            margin: 10px 0;
+        }
+        
+        .small-text {
+            font-size: 11px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="newspaper-container">
+    
+    <!-- Header Section -->
+    <div class="header-top">
+        <div class="header-left">
+            <div class="publication-info">Vol. 12, No. 45 | Karachi, Pakistan</div>
+            <div class="main-headline-banner">
+                POLAND'S DEPUTY FOREIGN MINISTER KILLED IN KARACHI
+            </div>
+            <div class="publication-info">Poland's President Escapes | Deputy Director of Intelligence & Two Photographers Dead | 18 Injured</div>
+        </div>
+        
+        <div class="header-right">
+            <div class="logo-container">
+                <img src="logo.PNG" alt="Azaad Logo">
+            </div>
+            <div class="independent-text">INDEPENDENT</div>
+            <div class="date-price">
+                Monday, Feb 17, 2026<br>
+                Price: 25 Paisa
+            </div>
+        </div>
+    </div>
+    
+    <!-- Three Column Layout -->
+    <div class="content-wrapper">
+        
+        <!-- LEFT COLUMN -->
+        <div class="column">
+            
+            <article class="article">
+                <img src="officials.jpg" alt="Polish Officials" class="article-image">
+                <p class="image-caption">Polish delegation officials photographed before the tragic incident at Karachi airport.</p>
+            </article>
+            
+            <article class="article">
+                <h3 class="highlight-green">Feroz Forcibly Seized Vehicle Keys</h3>
+                <p>Internal inquiry has revealed shocking details. Feroz unlawfully seized control of the vehicle by force at the airport. Officials confirmed he was strictly not assigned any driving duty.</p>
+                <p>Sources say severe disciplinary action is expected following completion of the ongoing departmental investigation. The unauthorized takeover raises serious questions about airport security protocols.</p>
+            </article>
+            
+            <div class="section-divider"></div>
+            
+            <article class="article">
+                <h3 class="highlight-red">Was This a Conspiracy?</h3>
+                <p>Questions are being raised whether the deadly incident was accidental or a carefully planned act. Investigative agencies are examining all angles including security lapses and external involvement.</p>
+                <p>Intelligence sources suggest possible coordination failures. The timing and circumstances remain under intense scrutiny as authorities seek answers.</p>
+            </article>
+            
+            <div class="section-divider"></div>
+            
+            <article class="article">
+                <h3>Airport Security Under Scanner</h3>
+                <p class="small-text">Multiple departments are being questioned about the security arrangements. Why was an unauthorized person allowed access to an official vehicle? How did he bypass multiple checkpoints?</p>
+                <p class="small-text">These questions demand immediate answers as Pakistan's international reputation hangs in balance following this unprecedented incident involving a foreign head of state.</p>
+            </article>
+            
+        </div>
+        
+        <!-- MIDDLE COLUMN -->
+        <div class="column">
+            
+            <article class="article">
+                <p style="font-weight: bold; margin-bottom: 10px;">KARACHI — In an unprecedented tragedy that has sent shockwaves through diplomatic circles, Poland's Deputy Minister for Foreign Affairs was killed in a devastating incident at Karachi airport during an official state visit.</p>
+                
+                <p>The incident occurred amid what were supposed to be tight security arrangements, immediately raising serious concerns regarding safety protocols for foreign delegations visiting Pakistan.</p>
+                
+                <img src="aftermath.jpg" alt="Aftermath" class="article-image">
+                <p class="image-caption">The chaotic scene at Karachi airport following the tragic collision that claimed multiple lives.</p>
+                
+                <p>According to official sources, Poland's President thankfully survived the incident without injury. However, the Deputy Foreign Minister, Deputy Director of Intelligence, and two photographers lost their lives. Eighteen others sustained injuries of varying severity.</p>
+                
+                <p>Eyewitnesses described scenes of absolute chaos as the vehicle suddenly took an unexpected U-turn and struck the delegation members and bystanders. The impact was so severe that victims were thrown several feet away.</p>
+                
+                <p>"It all happened in seconds," said one eyewitness. "We heard screaming and saw people running in all directions. The vehicle seemed out of control."</p>
+            </article>
+            
+            <div class="section-divider"></div>
+            
+            <article class="article">
+                <h3 class="highlight-navy">Emergency Response Overwhelmed</h3>
+                <p>Emergency medical services rushed to the scene but were initially overwhelmed by the number of casualties. Nearby hospitals were put on high alert to receive the injured.</p>
+                <p>Medical staff worked through the night treating victims. Several remain in critical condition fighting for their lives.</p>
+            </article>
+            
+        </div>
+        
+        <!-- RIGHT COLUMN -->
+        <div class="column">
+            
+            <article class="article">
+                <h2 class="highlight-navy">President Yahya Forms Judicial Commission</h2>
+                
+                <img src="yahya.jpg" alt="President Yahya Khan" class="portrait-right">
+                
+                <p>President Yahya Khan has officially ordered a high-level judicial inquiry into the devastating Karachi airport incident that has embarrassed the nation internationally.</p>
+                
+                <p>A special commission headed by a senior judge of the Supreme Court has been immediately formed to determine responsibility and examine the catastrophic security failures that led to this tragedy.</p>
+                
+                <p>The commission has been given wide-ranging powers to summon officials and examine all aspects of the incident. It is expected to submit its report within 30 days.</p>
+                
+                <p>"We will get to the bottom of this," said a spokesperson for the President's office. "Those responsible will face the full force of the law."</p>
+            </article>
+            
+            <div class="section-divider"></div>
+            
+            <article class="article">
+                <h3 class="highlight-red">Vehicle Crushed 20 People in U-Turn</h3>
+                <p>In a horrifying sequence, the speeding vehicle suddenly executed an unexpected U-turn and mercilessly ran over more than twenty individuals waiting to welcome the Polish delegation.</p>
+                <p>The victims included security personnel, photographers, protocol officers, and innocent bystanders. Many were crushed under the vehicle's wheels before it finally came to a stop.</p>
+            </article>
+            
+            <div class="section-divider"></div>
+            
+            <article class="article">
+                <h3>International Reactions Pour In</h3>
+                <p class="small-text">The Polish government has demanded a full investigation. Diplomatic sources say Warsaw is deeply dissatisfied with the security arrangements provided to their President.</p>
+                <p class="small-text">Several countries have expressed condolences while quietly reviewing their own state visit protocols to Pakistan.</p>
+            </article>
+            
+            <div class="sidebar-box">
+                <h4>Nigarshat Publishers</h4>
+                <p style="font-size: 11px; text-align: center; margin: 5px 0;">Winter Collection Now Available</p>
+                <ul>
+                    <li>History of the Subcontinent - Rs. 15</li>
+                    <li>Modern Urdu Poetry - Rs. 10</li>
+                    <li>Political Analysis 1970 - Rs. 12</li>
+                    <li>Classic Literature Guide - Rs. 8</li>
+                </ul>
+                <p style="font-size: 10px; text-align: center; margin-top: 5px; font-style: italic;">Visit your nearest bookstore today</p>
+            </div>
+            
+        </div>
+        
+    </div>
+    
+    <div style="text-align: center; margin-top: 15px; padding-top: 10px; border-top: 2px solid #000; font-size: 10px;">
+        <p>&copy; 2026 Azaad Newspaper Publication | Recreated for Web Technologies CS-4070 | Awais - 22p_9384</p>
+    </div>
+    
+</div>
+
+</body>
+</html>
